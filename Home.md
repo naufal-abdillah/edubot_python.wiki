@@ -38,7 +38,6 @@ This program reads image inputs and scan them with keras_ocr. the scanned output
 *   pickle
 
 ### Required Files
-*   questions.txt
 *   image.png (image files png or jpg)
 
 ## train.py
